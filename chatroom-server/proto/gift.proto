@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package chatroom.protocol;
+
+message GiftBody {
+  uint64 room_id = 1;
+  uint64 user_id = 2;
+  string user_name = 3;
+  string gift_name = 4;
+  uint32 gift_count = 5;
+  uint64 sent_at = 6;
+}
+
+message HeartbeatBody {
+  uint64 room_id = 1;
+  uint64 user_id = 2;
+  uint64 client_ts = 3;
+}

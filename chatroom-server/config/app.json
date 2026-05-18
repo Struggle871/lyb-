@@ -1,0 +1,60 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8899,
+    "backlog": 128
+  },
+  "threadPool": {
+    "corePoolSize": 16,
+    "maxPoolSize": 32,
+    "keepAliveSeconds": 60,
+    "queueCapacity": 10000
+  },
+  "mysql": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "database": "chatroom",
+    "username": "root",
+    "password": "005283",
+    "minPoolSize": 4,
+    "maxPoolSize": 32,
+    "idleTimeoutMs": 60000,
+    "connectionTimeoutMs": 3000
+  },
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": "",
+    "database": 0,
+    "minPoolSize": 2,
+    "maxPoolSize": 16,
+    "connectionTimeoutMs": 2000,
+    "maxRetries": 3
+  },
+  "heartbeat": {
+    "clientIntervalSeconds": 10,
+    "serverTimeoutSeconds": 30,
+    "loginTimeoutSeconds": 30
+  },
+  "rateLimit": {
+    "danmakuPerUserPerSecond": 1,
+    "danmakuPerRoomPerSecond": 100,
+    "burstAllowance": 3
+  },
+  "room": {
+    "maxRoomCount": 10000,
+    "recentDanmakuCacheSize": 50,
+    "onlineCountSyncIntervalSeconds": 15
+  },
+  "filter": {
+    "sensitiveWordsFile": "sensitive_words.txt",
+    "reloadIntervalMinutes": 5,
+    "maxContentLength": 512
+  },
+  "log": {
+    "level": "INFO",
+    "filePath": "logs/chatroom.log",
+    "maxHistoryDays": 30,
+    "maxFileSizeMB": 100
+  }
+}
